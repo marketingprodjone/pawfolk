@@ -63,6 +63,11 @@
   
     .product-gallery video{display:block;width:100%;height:210px;object-fit:cover;background:#000;border-radius:12px}
     @media(max-width:640px){.product-gallery video{height:180px}}
+  
+    .hero-ugc{grid-template-columns:repeat(4,minmax(0,1fr))}
+    .hero-ugc .ugc-featured video{aspect-ratio:9/16;max-height:none;object-fit:cover}
+    .ugc-featured h3{font-size:clamp(11px,1.3vw,14px)}
+    @media(max-width:640px){.hero-ugc{grid-template-columns:repeat(2,minmax(0,1fr))}}
   </style>
 </head>
 <body>
@@ -96,6 +101,12 @@
             <video controls playsinline muted preload="metadata" aria-label="Hubulk stainless steel dog bowls video"><source src="Mealtime%20made%20easy%21%20%F0%9F%90%B6%F0%9F%90%B1.mp4" type="video/mp4"></video>
             <h3>Hubulk Pet Dog Bowls – 2 Stainless Steel Dog Bowl 🐶🍽️</h3>
             <a class="btn" href="https://link.amazon/B01fnP80I" target="_blank" rel="sponsored noopener noreferrer">Buy here ↗</a>
+          </div>
+          <div class="ugc-featured" id="new-on-amazon-4">
+            <span class="new-tag">New on Amazon</span>
+            <video controls playsinline muted preload="metadata" aria-label="Interactive jumping dog soccer ball video"><source src="dog-ball-shorts.mp4" type="video/mp4"></video>
+            <h3>Interactive Dog Soccer Ball to Keep Them Busy 🐶⚽</h3>
+            <a class="btn" href="https://link.amazon/B0a1scUB6" target="_blank" rel="sponsored noopener noreferrer">Buy here ↗</a>
           </div>
         </div>
       </div>
